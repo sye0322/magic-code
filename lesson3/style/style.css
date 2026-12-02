@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Gasoek+One&display=swap');
+
+img {
+  display: block;
+}
+
+.img-fixed {
+  width: 400px;
+  height: 200px;
+  margin-bottom: 20px;
+}
+
+.img-ratio {
+  width: 400px;
+  height: auto;
+  aspect-ratio: 16/9;
+  margin-bottom: 20px;
+}
+.img-reponsive {
+  width: 40%;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.img-viewport {
+  width: 50vw;
+  height: 30vh;
+  margin-bottom: 20px;
+  object-fit: cover;
+}
+
+.normal {
+  font-style: normal;
+}
+.italic {
+  font-style: italic;
+}
+.oblique span {
+  font-style: oblique;
+}
+
+.font span {
+  font-family: 'Gasoek One', sans-serif;
+}
+
+body {
+  background-color: white;
+  color: black;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+/* @media (max-width: 800px) {
+  body {
+    background-color: lightgray;
+  }
+  h1 {
+    font-size: 24px;
+    color: darkblue;
+  }
+} */
+@media (800px>width) {
+  body {
+    background-color: lightgray;
+  }
+  h1 {
+    font-size: 24px;
+    color: darkblue;
+  }
+}
+
+/* @media (prefers-color-scheme: dark) {
+  body {
+    background-color: #121212;
+    color: white;
+  }
+  h1 {
+    color: #90caf9;
+  }
+} */
+
+/* body {
+  background-color: light-dark(lightgray, #121212);
+  color: light-dark(black, white);
+}
+h1 {
+  color: light-dark(darkblue, #90caf9);
+} */

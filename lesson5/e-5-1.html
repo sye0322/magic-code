@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>css position 예제</title>
+    <link rel="stylesheet" href="./styles/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>css position 속성 예제</h1>
+      <p>static, relative, absolute, fixed, sticky 동작 비교</p>
+    </header>
+
+    <section class="section">
+      <h2>static</h2>
+      <div class="flow">
+        <p>
+          position: static은 요소가 원래 있는 곳에 위치하게 합니다. = 기본값
+        </p>
+        <div class="box"></div>
+        <div class="box static">static</div>
+        <div class="box"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>relative</h2>
+      <div class="flow">
+        <p>
+          position: relative는 요소의 원래 위치를 기준으로 이동합니다. 다른
+          요소의 레이아웃에는 영향을 주지 않으며, 이동 전의 공간을 그대로
+          유지됩니다.
+        </p>
+        <div class="box"></div>
+        <div class="box relative">relative</div>
+        <div class="box"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>absolute</h2>
+      <div class="abs-wrap">
+        <p>
+          position: absolute는 가장 가까운 position 속성이 지정된 부모 요소를
+          기준으로 배치됩니다. 기준 요소가 없을면 body 또는 html을 기준으로
+          합니다.
+        </p>
+        <div class="box"></div>
+        <div class="box absolute">absolute</div>
+        <div class="box"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>fixed</h2>
+      <p>
+        position: fixed는 브라우저 뷰포트를 기준으로 고정됩니다. 페이지를
+        스크롤해도 같은 위치에 고정됩니다.
+      </p>
+      <p class="filler">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eveniet, illo?
+        Aperiam sequi fuga deserunt nostrum veniam dolorem velit, fugit voluptas
+        vel at impedit odit, nemo maiores accusamus, corrupti numquam eos esse
+        est. Dolor ea enim consectetur iste tempore. Nam, porro?
+      </p>
+      <p class="filler">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eveniet, illo?
+        Aperiam sequi fuga deserunt nostrum veniam dolorem velit, fugit voluptas
+        vel at impedit odit, nemo maiores accusamus, corrupti numquam eos esse
+        est. Dolor ea enim consectetur iste tempore. Nam, porro?
+      </p>
+      <p class="filler">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eveniet, illo?
+        Aperiam sequi fuga deserunt nostrum veniam dolorem velit, fugit voluptas
+        vel at impedit odit, nemo maiores accusamus, corrupti numquam eos esse
+        est. Dolor ea enim consectetur iste tempore. Nam, porro?
+      </p>
+      <div class="box fixed">fixed</div>
+    </section>
+
+    <section class="section">
+      <h2>sticky</h2>
+      <div class="sticky-wrap">
+        <aside class="box sticky">sticky</aside>
+        <div class="sticky-content">
+          <p>
+            position: sticky는 스크롤 위치에 따라 상대적으로 이동하다가, 지정한
+            위치에 도달하면 해당 위치에 고정됩니다.단, 스크롤 컨테이너 영역을
+            벗어나면 더 이상 고정되지 않습니다.
+          </p>
+          <p class="filler">
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Velit iure
+            sint quas, asperiores recusandae eligendi voluptate illo quos
+            possimus dignissimos nobis voluptatem odit deleniti aspernatur. Quo
+            quis unde accusantium dolorem temporibus. Voluptate eveniet,
+            officiis rerum aspernatur eos illo voluptatum at, iusto assumenda,
+            perferendis itaque accusantium adipisci quo ea quis hic! Magnam
+            assumenda fugiat explicabo. Distinctio porro tempore explicabo
+            voluptas impedit esse vitae incidunt obcaecati minima modi.
+            Voluptate ut corrupti deserunt numquam maxime animi ipsa veritatis
+            adipisci magni voluptas similique eius cum nostrum, fuga quisquam
+            nisi. Aliquid, assumenda molestiae. Corrupti atque consectetur, nemo
+            temporibus nulla ipsa natus dolore soluta cupiditate placeat
+            molestiae iusto esse accusantium suscipit voluptatem provident!
+            Consequuntur molestiae atque delectus neque. Maiores quas possimus
+            accusamus fuga alias commodi omnis doloribus quam, dolorem
+            aspernatur perspiciatis cum. Possimus incidunt voluptatem neque ea
+            dolor ad ab? Iusto ipsam nostrum, sed iste veritatis nihil
+            necessitatibus praesentium id provident? Ea culpa quidem animi
+            molestiae repellat sint quam debitis asperiores modi magnam sequi in
+            maxime sunt nisi iusto, cum, quisquam error. Adipisci et ratione,
+            quo voluptate esse, facere quaerat earum odit mollitia dolor porro
+            harum sit reprehenderit magnam veritatis saepe similique labore
+            molestiae consequatur quis iste aliquam deserunt! Eveniet, sequi
+            atque a aspernatur facere quidem!
+          </p>
+          <p class="filler">
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Velit iure
+            sint quas, asperiores recusandae eligendi voluptate illo quos
+            possimus dignissimos nobis voluptatem odit deleniti aspernatur. Quo
+            quis unde accusantium dolorem temporibus. Voluptate eveniet,
+            officiis rerum aspernatur eos illo voluptatum at, iusto assumenda,
+            perferendis itaque accusantium adipisci quo ea quis hic! Magnam
+            assumenda fugiat explicabo. Distinctio porro tempore explicabo
+            voluptas impedit esse vitae incidunt obcaecati minima modi.
+            Voluptate ut corrupti deserunt numquam maxime animi ipsa veritatis
+            adipisci magni voluptas similique eius cum nostrum, fuga quisquam
+            nisi. Aliquid, assumenda molestiae. Corrupti atque consectetur, nemo
+            temporibus nulla ipsa natus dolore soluta cupiditate placeat
+            molestiae iusto esse accusantium suscipit voluptatem provident!
+            Consequuntur molestiae atque delectus neque. Maiores quas possimus
+            accusamus fuga alias commodi omnis doloribus quam, dolorem
+            aspernatur perspiciatis cum. Possimus incidunt voluptatem neque ea
+            dolor ad ab? Iusto ipsam nostrum, sed iste veritatis nihil
+            necessitatibus praesentium id provident? Ea culpa quidem animi
+            molestiae repellat sint quam debitis asperiores modi magnam sequi in
+            maxime sunt nisi iusto, cum, quisquam error. Adipisci et ratione,
+            quo voluptate esse, facere quaerat earum odit mollitia dolor porro
+            harum sit reprehenderit magnam veritatis saepe similique labore
+            molestiae consequatur quis iste aliquam deserunt! Eveniet, sequi
+            atque a aspernatur facere quidem!
+          </p>
+          <p class="filler">
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Velit iure
+            sint quas, asperiores recusandae eligendi voluptate illo quos
+            possimus dignissimos nobis voluptatem odit deleniti aspernatur. Quo
+            quis unde accusantium dolorem temporibus. Voluptate eveniet,
+            officiis rerum aspernatur eos illo voluptatum at, iusto assumenda,
+            perferendis itaque accusantium adipisci quo ea quis hic! Magnam
+            assumenda fugiat explicabo. Distinctio porro tempore explicabo
+            voluptas impedit esse vitae incidunt obcaecati minima modi.
+            Voluptate ut corrupti deserunt numquam maxime animi ipsa veritatis
+            adipisci magni voluptas similique eius cum nostrum, fuga quisquam
+            nisi. Aliquid, assumenda molestiae. Corrupti atque consectetur, nemo
+            temporibus nulla ipsa natus dolore soluta cupiditate placeat
+            molestiae iusto esse accusantium suscipit voluptatem provident!
+            Consequuntur molestiae atque delectus neque. Maiores quas possimus
+            accusamus fuga alias commodi omnis doloribus quam, dolorem
+            aspernatur perspiciatis cum. Possimus incidunt voluptatem neque ea
+            dolor ad ab? Iusto ipsam nostrum, sed iste veritatis nihil
+            necessitatibus praesentium id provident? Ea culpa quidem animi
+            molestiae repellat sint quam debitis asperiores modi magnam sequi in
+            maxime sunt nisi iusto, cum, quisquam error. Adipisci et ratione,
+            quo voluptate esse, facere quaerat earum odit mollitia dolor porro
+            harum sit reprehenderit magnam veritatis saepe similique labore
+            molestiae consequatur quis iste aliquam deserunt! Eveniet, sequi
+            atque a aspernatur facere quidem!
+          </p>
+          <p class="filler">
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Velit iure
+            sint quas, asperiores recusandae eligendi voluptate illo quos
+            possimus dignissimos nobis voluptatem odit deleniti aspernatur. Quo
+            quis unde accusantium dolorem temporibus. Voluptate eveniet,
+            officiis rerum aspernatur eos illo voluptatum at, iusto assumenda,
+            perferendis itaque accusantium adipisci quo ea quis hic! Magnam
+            assumenda fugiat explicabo. Distinctio porro tempore explicabo
+            voluptas impedit esse vitae incidunt obcaecati minima modi.
+            Voluptate ut corrupti deserunt numquam maxime animi ipsa veritatis
+            adipisci magni voluptas similique eius cum nostrum, fuga quisquam
+            nisi. Aliquid, assumenda molestiae. Corrupti atque consectetur, nemo
+            temporibus nulla ipsa natus dolore soluta cupiditate placeat
+            molestiae iusto esse accusantium suscipit voluptatem provident!
+            Consequuntur molestiae atque delectus neque. Maiores quas possimus
+            accusamus fuga alias commodi omnis doloribus quam, dolorem
+            aspernatur perspiciatis cum. Possimus incidunt voluptatem neque ea
+            dolor ad ab? Iusto ipsam nostrum, sed iste veritatis nihil
+            necessitatibus praesentium id provident? Ea culpa quidem animi
+            molestiae repellat sint quam debitis asperiores modi magnam sequi in
+            maxime sunt nisi iusto, cum, quisquam error. Adipisci et ratione,
+            quo voluptate esse, facere quaerat earum odit mollitia dolor porro
+            harum sit reprehenderit magnam veritatis saepe similique labore
+            molestiae consequatur quis iste aliquam deserunt! Eveniet, sequi
+            atque a aspernatur facere quidem!
+          </p>
+          <p class="filler">
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Velit iure
+            sint quas, asperiores recusandae eligendi voluptate illo quos
+            possimus dignissimos nobis voluptatem odit deleniti aspernatur. Quo
+            quis unde accusantium dolorem temporibus. Voluptate eveniet,
+            officiis rerum aspernatur eos illo voluptatum at, iusto assumenda,
+            perferendis itaque accusantium adipisci quo ea quis hic! Magnam
+            assumenda fugiat explicabo. Distinctio porro tempore explicabo
+            voluptas impedit esse vitae incidunt obcaecati minima modi.
+            Voluptate ut corrupti deserunt numquam maxime animi ipsa veritatis
+            adipisci magni voluptas similique eius cum nostrum, fuga quisquam
+            nisi. Aliquid, assumenda molestiae. Corrupti atque consectetur, nemo
+            temporibus nulla ipsa natus dolore soluta cupiditate placeat
+            molestiae iusto esse accusantium suscipit voluptatem provident!
+            Consequuntur molestiae atque delectus neque. Maiores quas possimus
+            accusamus fuga alias commodi omnis doloribus quam, dolorem
+            aspernatur perspiciatis cum. Possimus incidunt voluptatem neque ea
+            dolor ad ab? Iusto ipsam nostrum, sed iste veritatis nihil
+            necessitatibus praesentium id provident? Ea culpa quidem animi
+            molestiae repellat sint quam debitis asperiores modi magnam sequi in
+            maxime sunt nisi iusto, cum, quisquam error. Adipisci et ratione,
+            quo voluptate esse, facere quaerat earum odit mollitia dolor porro
+            harum sit reprehenderit magnam veritatis saepe similique labore
+            molestiae consequatur quis iste aliquam deserunt! Eveniet, sequi
+            atque a aspernatur facere quidem!
+          </p>
+          <p class="filler">
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Velit iure
+            sint quas, asperiores recusandae eligendi voluptate illo quos
+            possimus dignissimos nobis voluptatem odit deleniti aspernatur. Quo
+            quis unde accusantium dolorem temporibus. Voluptate eveniet,
+            officiis rerum aspernatur eos illo voluptatum at, iusto assumenda,
+            perferendis itaque accusantium adipisci quo ea quis hic! Magnam
+            assumenda fugiat explicabo. Distinctio porro tempore explicabo
+            voluptas impedit esse vitae incidunt obcaecati minima modi.
+            Voluptate ut corrupti deserunt numquam maxime animi ipsa veritatis
+            adipisci magni voluptas similique eius cum nostrum, fuga quisquam
+            nisi. Aliquid, assumenda molestiae. Corrupti atque consectetur, nemo
+            temporibus nulla ipsa natus dolore soluta cupiditate placeat
+            molestiae iusto esse accusantium suscipit voluptatem provident!
+            Consequuntur molestiae atque delectus neque. Maiores quas possimus
+            accusamus fuga alias commodi omnis doloribus quam, dolorem
+            aspernatur perspiciatis cum. Possimus incidunt voluptatem neque ea
+            dolor ad ab? Iusto ipsam nostrum, sed iste veritatis nihil
+            necessitatibus praesentium id provident? Ea culpa quidem animi
+            molestiae repellat sint quam debitis asperiores modi magnam sequi in
+            maxime sunt nisi iusto, cum, quisquam error. Adipisci et ratione,
+            quo voluptate esse, facere quaerat earum odit mollitia dolor porro
+            harum sit reprehenderit magnam veritatis saepe similique labore
+            molestiae consequatur quis iste aliquam deserunt! Eveniet, sequi
+            atque a aspernatur facere quidem!
+          </p>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

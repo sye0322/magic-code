@@ -1,0 +1,55 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  max-width: 1200px;
+}
+
+h1 {
+  text-align: center;
+  margin-block: 20px;
+}
+
+h2 {
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.section {
+  background-color: oklch(70% 0.1 200);
+  padding: 20px 20px 10px 20px;
+  margin-inline: 20px;
+}
+
+.container {
+  background-color: oklch(95% 0.05 150);
+  font-size: 18px;
+  padding: 30px;
+  margin-bottom: 30px;
+}
+
+.min {
+  width: min(50%, 500px);
+}
+
+.max {
+  width: max(300px, 50%);
+}
+
+.grid {
+  display: grid;
+  padding: 0 20px;
+}
+
+/* flex 말고 grid용으로 사용 가능 */
+.minmax {
+  grid-template-columns: minmax(300px, 500px);
+}
+.item {
+  background-color: oklch(80% 0.1 60);
+  padding: 30px;
+}

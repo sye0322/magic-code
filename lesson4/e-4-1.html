@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <title>flex</title>
+  </head>
+  <body>
+    <h1>flex</h1>
+    <h2>No Flex</h2>
+    <div class="container">
+      <div class="item">item1</div>
+      <div class="item">item2</div>
+      <div class="item">item3</div>
+      <div class="item">item4</div>
+      <div class="item">item5</div>
+    </div>
+    <div class="container">
+      <div class="item">Lorem</div>
+      <div class="item">Lorem ipsum dolor sit amet</div>
+      <div class="item">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tempora,
+        repellendus.
+      </div>
+      <div class="item">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos explicabo
+        odio autem distinctio ipsa excepturi?
+      </div>
+      <div class="item">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum veniam
+        rerum dolores illo vitae eum nostrum sit voluptates, recusandae
+        asperiores.
+      </div>
+    </div>
+
+    <h2>Default</h2>
+    <div class="container flex">
+      <div class="item">item1</div>
+      <div class="item">item2</div>
+      <div class="item">item3</div>
+      <div class="item">item4</div>
+      <div class="item">item5</div>
+    </div>
+    <div class="container flex">
+      <div class="item">Lorem</div>
+      <div class="item">Lorem ipsum dolor sit amet</div>
+      <div class="item">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tempora,
+        repellendus.
+      </div>
+      <div class="item">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos explicabo
+        odio autem distinctio ipsa excepturi?
+      </div>
+      <div class="item">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum veniam
+        rerum dolores illo vitae eum nostrum sit voluptates, recusandae
+        asperiores.
+      </div>
+    </div>
+
+    <h2>flex-direction</h2>
+    <div class="container flex dir">
+      <div class="item">item1</div>
+      <div class="item">item2</div>
+      <div class="item">item3</div>
+      <div class="item">item4</div>
+      <div class="item">item5</div>
+    </div>
+
+    <h2>wrap</h2>
+    <div class="container flex wrap">
+      <div class="item">Lorem</div>
+      <div class="item">Lorem ipsum dolor sit amet</div>
+      <div class="item">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tempora,
+        repellendus.
+      </div>
+      <div class="item">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos explicabo
+        odio autem distinctio ipsa excepturi?
+      </div>
+      <div class="item">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum veniam
+        rerum dolores illo vitae eum nostrum sit voluptates, recusandae
+        asperiores.
+      </div>
+    </div>
+
+    <h2>align-content</h2>
+    <div class="container flex wrap ac h300">
+      <div class="item">Lorem</div>
+      <div class="item">Lorem ipsum dolor sit amet</div>
+      <div class="item">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tempora,
+        repellendus.
+      </div>
+      <div class="item">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos explicabo
+        odio autem distinctio ipsa excepturi?
+      </div>
+      <div class="item">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum veniam
+        rerum dolores illo vitae eum nostrum sit voluptates, recusandae
+        asperiores.
+      </div>
+    </div>
+    <h2>align-item</h2>
+    <div class="container flex ai h300">
+      <div class="item">Lorem</div>
+      <div class="item">Lorem ipsum dolor sit amet</div>
+      <div class="item">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tempora,
+        repellendus.
+      </div>
+      <div class="item">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos explicabo
+        odio autem distinctio ipsa excepturi?
+      </div>
+      <div class="item">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum veniam
+        rerum dolores illo vitae eum nostrum sit voluptates, recusandae
+        asperiores.
+      </div>
+    </div>
+
+    <h2>align-self</h2>
+    <div class="container flex h300">
+      <div class="item as-1">start</div>
+      <div class="item as-2">center</div>
+      <div class="item as-3">end</div>
+      <div class="item as-4">stretch</div>
+      <div class="item as-5">baseline</div>
+    </div>
+    <h2>gap</h2>
+    <div class="container flex gap">
+      <div class="item">item1</div>
+      <div class="item">item2</div>
+      <div class="item">item3</div>
+      <div class="item">item4</div>
+      <div class="item">item5</div>
+    </div>
+    <h2>justify-content</h2>
+    <div class="container flex jc">
+      <div class="item">item1</div>
+      <div class="item">item2</div>
+      <div class="item">item3</div>
+      <div class="item">item4</div>
+      <div class="item">item5</div>
+    </div>
+    <h2>flex-grow</h2>
+    <div class="container flex">
+      <div class="item grow-1">item1</div>
+      <div class="item grow-2 green">item2</div>
+      <div class="item grow-1">item3</div>
+      <div class="item grow-1">item4</div>
+      <div class="item grow-1">item5</div>
+    </div>
+    <h2>flex-shrink</h2>
+    <div class="container flex">
+      <div class="item shrink-1">item1</div>
+      <div class="item shrink-2 green">item2</div>
+      <div class="item shrink-1">item3</div>
+      <div class="item shrink-1">item4</div>
+      <div class="item shrink-1">item5</div>
+    </div>
+
+    <h2>flex-basis</h2>
+    <div class="container flex">
+      <div class="item basis-1">1</div>
+      <div class="item basis-2 green">2</div>
+      <div class="item basis-1">3</div>
+      <div class="item basis-1">4</div>
+      <div class="item basis-1">5</div>
+    </div>
+  </body>
+</html>
